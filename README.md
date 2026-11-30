@@ -10,14 +10,15 @@
 
 ## Данные
 
-Источник — соревнование **AI4EAC Climate & Health Risk Prediction Challenge** на Zindi. Данные соревнования распространяются по лицензии CC BY-SA 4.0. [Страница данных](https://zindi.world/competitions/climate-health-risk-prediction-challenge/data) · [Правила соревнования](https://zindi.world/competitions/climate-health-risk-prediction-challenge) · [Лицензия](https://creativecommons.org/licenses/by-sa/4.0/)
+CSV предоставлены организаторами соревнования **AI4EAC Climate & Health Risk Prediction Challenge** на Zindi и размещены в корне репозитория без изменений по лицензии CC BY-SA 4.0. [Страница данных](https://zindi.world/competitions/climate-health-risk-prediction-challenge/data) · [Правила соревнования](https://zindi.world/competitions/climate-health-risk-prediction-challenge) · [Лицензия](https://creativecommons.org/licenses/by-sa/4.0/)
 
 | Файл | Содержимое |
 | --- | --- |
-| `Train.csv` | 3 146 размеченных записей за 2007–2022 годы. Из них 2 047 относятся к климатически чувствительной категории. |
-| `Test.csv` | 1 030 записей без меток для конкурсных предсказаний. |
-| `climate_features.csv` | Осадки из CHIRPS, температура из ERA5-Land, индекс растительности NDVI из MODIS, высота и уклон местности. Признаки присоединяются по `ID`. |
-| `data_dictionary.csv`, `downloaded_climate_features_data_dictionary.csv` | Описания исходных и дополнительных признаков. |
+| [Train.csv](Train.csv) | 3 146 размеченных записей за 2007–2022 годы. Из них 2 047 относятся к климатически чувствительной категории. |
+| [Test.csv](Test.csv) | 1 030 записей без меток для конкурсных предсказаний. |
+| [climate_features.csv](climate_features.csv) | Осадки из CHIRPS, температура из ERA5-Land, индекс растительности NDVI из MODIS, высота и уклон местности. Признаки присоединяются по `ID`. |
+| [data_dictionary.csv](data_dictionary.csv), [downloaded_climate_features_data_dictionary.csv](downloaded_climate_features_data_dictionary.csv) | Описания исходных и дополнительных признаков. |
+| [SampleSubmission.csv](SampleSubmission.csv) | Шаблон конкурсной выгрузки предсказаний. |
 
 ## План экспериментов
 
@@ -38,7 +39,7 @@
    cd ai-ml-project
    ```
 
-2. Скачайте архив с Zindi и распакуйте его в корень репозитория. Файлы `Train.csv`, `Test.csv` и `climate_features.csv` должны лежать рядом с `climate_health_starter_notebook_.ipynb`. [Скачать данные и ноутбук](https://zindi.world/competitions/climate-health-risk-prediction-challenge/data)
+2. Скачайте `climate_health_starter_notebook_.ipynb` и положите его в корень репозитория рядом с CSV. [Скачать стартовый ноутбук](https://zindi.world/competitions/climate-health-risk-prediction-challenge/data)
 3. Установите зависимости и откройте ноутбук в JupyterLab.
 
    ```bash

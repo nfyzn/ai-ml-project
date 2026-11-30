@@ -1,12 +1,6 @@
 /.venv/
 /.ipynb_checkpoints/
 __pycache__/
-/Train.csv
-/Test.csv
-/SampleSubmission.csv
-/climate_features.csv
-/data_dictionary.csv
-/downloaded_climate_features_data_dictionary.csv
 /climate_health_starter_notebook_.ipynb
 /AI4EAC Health Challenge Info.pdf
 /starter_submission.csv
